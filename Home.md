@@ -1,3 +1,5 @@
+# Explorers. Builders. Engineers.
+
 We are THE 8800 — a product development studio building next-gen digital solutions across GenAI, Cloud, Mobile, IoT, and beyond. Our team combines deep engineering expertise with design thinking to solve real-world problems with scalable, high-impact technology. We don’t just ship code. We shape strategy, frameworks, and platforms that power growth for startups and enterprises alike.
 
 # What You'll Find Here
